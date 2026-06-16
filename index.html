@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi experiencia en Moda ECCI — Bitácora de color</title>
+<meta name="description" content="Sitio informativo sobre la experiencia en el evento Moda ECCI: teoría del color, semiología, Pantone y su relación con el desarrollo FrontEnd, además de una reflexión sobre sostenibilidad y economía circular.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+
+<!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+<header class="navbar">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="swatch" aria-hidden="true"></span>
+      Bitácora&nbsp;<em>Moda ECCI</em>
+    </a>
+    <button class="nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="experiencia.html">Mi experiencia</a></li>
+      <li><a href="experiencia.html#galeria">Galería</a></li>
+      <li><a href="glossary.html">Glossary</a></li>
+      <li><a href="sostenibilidad.html">Sostenibilidad</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Actividad académica · ADSO · SENA — Centro de Manufactura en Textil y Cuero</span>
+      <h1>Moda ECCI: el color como <em>lenguaje</em> entre la moda y el código.</h1>
+      <p class="lede">
+        Sitio web informativo desarrollado como evidencia académica de la experiencia en el evento
+        <strong>Moda ECCI</strong>, espacio dedicado al diseño, la creatividad y la innovación aplicada
+        a la industria de la moda. Aquí documentamos la conferencia de Sara Viloria sobre teoría
+        del color, semiología y Pantone, y su relación directa con el desarrollo FrontEnd.
+      </p>
+      <div class="hero-meta">
+        <span><strong>Conferencista:</strong> Sara Viloria</span>
+        <span><strong>Enfoque:</strong> Teoría del color &amp; UX</span>
+        <span><strong>Tecnologías:</strong> HTML5 · CSS3 · JS · Bootstrap</span>
+      </div>
+      <div class="hero-actions">
+        <a href="experiencia.html" class="btn btn-primary">Ver mi experiencia</a>
+        <a href="glossary.html" class="btn">Glosario técnico</a>
+      </div>
+    </div>
+
+    <div class="wheel-card">
+      <span class="eyebrow">Ejercicio de la charla</span>
+      <p class="wheel-title">Mueve el cursor por el círculo cromático</p>
+      <div class="wheel-wrap">
+        <div class="color-wheel" id="color-wheel" role="img" aria-label="Círculo cromático interactivo"></div>
+        <div id="wheel-readout">
+          <div class="readout-swatch" aria-hidden="true"></div>
+          <p class="readout-name">Rojo cinabrio</p>
+          <p class="readout-tags">cálido · pasión · alerta</p>
+        </div>
+      </div>
+      <p class="wheel-hint">
+        Como propone Sara Viloria: nombra el color, dale un recuerdo como apellido y descubre
+        cómo se siente. Todos tenemos un catálogo personal de colores.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTENIDO PRINCIPAL
+     ============================================================ -->
+<main id="contenido">
+
+  <!-- ---------- Objetivo del sitio ---------- -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Objetivo del sitio</span>
+        <h2>De la teoría del color al diseño de interfaces</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="reflection-card">
+            <h3>Documentar el aprendizaje</h3>
+            <p>
+              Registrar de forma bilingüe (español / inglés) los conceptos centrales de la
+              conferencia de Sara Viloria: teoría del color, semiología, Pantone y diseño
+              aplicado a productos y experiencias.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="reflection-card">
+            <h3>Conectar moda y FrontEnd</h3>
+            <p>
+              Mostrar cómo los principios de color, jerarquía visual e identidad gráfica
+              de la industria de la moda se aplican directamente al diseño de interfaces,
+              UX e interacción de usuario.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="reflection-card">
+            <h3>Reflexionar sobre sostenibilidad</h3>
+            <p>
+              Cerrar con un análisis sobre tecnología, economía circular y responsabilidad
+              organizacional: reducción de residuos, reutilización y producción sostenible.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- Catálogo de pigmentos históricos ---------- -->
+  <section class="section-alt" id="catalogo">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Catálogo de pigmentos · Historia del color</span>
+        <h2>Cada color tiene un origen — y casi siempre es extraño</h2>
+        <p class="lede">
+          Antes del círculo cromático, los pigmentos se obtenían de fuentes insólitas: orina de
+          vaca, moluscos triturados, momias e incluso minerales tóxicos. Esta es una muestra de
+          cuatro pigmentos mencionados en la charla, presentados como fichas de catálogo.
+        </p>
+      </div>
+
+      <div class="pigment-grid">
+        <article class="pigment-card">
+          <div class="pigment-swatch" style="background:#2C4A6E" data-code="PIG. 01"></div>
+          <div class="pigment-body">
+            <h3>Azul ultramar</h3>
+            <p>
+              Pigmento extraído del lapislázuli traído "del otro lado del mar". Tan costoso que
+              se reservaba casi exclusivamente para retratar a la Virgen María, asociación
+              simbólica que persiste hasta hoy.
+            </p>
+          </div>
+        </article>
+
+        <article class="pigment-card">
+          <div class="pigment-swatch" style="background:#5C7A4A" data-code="PIG. 02"></div>
+          <div class="pigment-body">
+            <h3>Verde Scheele</h3>
+            <p>
+              Verde brillante a base de arsénico, popular en la moda y repostería de la era
+              victoriana. Muy llamativo, pero ligado a la enfermedad y muerte de quienes lo
+              usaban con frecuencia.
+            </p>
+          </div>
+        </article>
+
+        <article class="pigment-card">
+          <div class="pigment-swatch" style="background:#5B3A6E" data-code="PIG. 03"></div>
+          <div class="pigment-body">
+            <h3>Púrpura de Tiro</h3>
+            <p>
+              Se necesitaban toneladas de moluscos para producir muy poco pigmento. Su altísimo
+              costo lo convirtió en color exclusivo de la realeza, una connotación que aún
+              conserva.
+            </p>
+          </div>
+        </article>
+
+        <article class="pigment-card">
+          <div class="pigment-swatch" style="background:#D9A23B" data-code="PIG. 04"></div>
+          <div class="pigment-body">
+            <h3>Amarillo Indian Yellow</h3>
+            <p>
+              Pigmento de origen animal cuya producción generó uno de los primeros casos
+              documentados de maltrato animal en Inglaterra, recordándonos que la historia
+              del color también es la historia de la industria.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- Newton vs Goethe ---------- -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Dos miradas sobre el color</span>
+        <h2>Newton estudió el ojo; Goethe estudió a la persona</h2>
+      </div>
+
+      <div class="row g-4 align-items-center mb-4">
+        <div class="col-md-6">
+          <img src="img/charla/3.png" alt="Collage histórico con personajes de época, libros de pigmentos y un mapa antiguo, representando el origen histórico de los colores." class="rounded">
+        </div>
+        <div class="col-md-6">
+          <h3 class="mb-3">Newton: el círculo cromático como capricho</h3>
+          <p>
+            El primer círculo cromático lo creó Isaac Newton hace apenas trescientos años, mucho
+            después de obras como la Capilla Sixtina. Newton no buscaba estudiar el color en sí,
+            sino la óptica: cómo funciona el ojo. Al separar la luz con un prisma descubrió que
+            los objetos no emiten color, sino que absorben y reflejan distintas longitudes de
+            onda. Dibujó el espectro en un círculo de siete colores —inspirado en Copérnico y en
+            su fascinación por el número siete— e incluyó el índigo aunque casi no se percibía,
+            simplemente porque era el único pigmento azul disponible en su época.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4 align-items-center">
+        <div class="col-md-6 order-md-2">
+          <img src="img/charla/5.png" alt="Retrato de Johann Wolfgang von Goethe junto a libros, una caja de pigmentos y la frase: el único hombre que no se equivoca es el que nunca hace nada." class="rounded">
+        </div>
+        <div class="col-md-6 order-md-1">
+          <h3 class="mb-3">Goethe: nace la psicología del color</h3>
+          <p>
+            Cien años después, Goethe cuestionó a Newton: la ciencia explicaba el ojo, pero no
+            cómo se sienten las personas frente al color. En sus diarios relató cómo, tras ver
+            a una mujer con un vestido rojo intenso, al mirar hacia otro lado percibió un
+            "espectro verde" en el espacio donde ella había estado. Esa observación —el mismo
+            efecto que vivimos al mirar la imagen de la mujer y el punto en su nariz— es la raíz
+            de muchas ilusiones ópticas: el ojo busca constantemente equilibrar los colores que
+            ve y los que no ve.
+          </p>
+        </div>
+      </div>
+
+      <div class="pull-quote">
+        El color es el lugar donde nuestro cerebro y el universo se encuentran.
+        <cite>Paul Klee, citado en la charla de Sara Viloria</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- Carrusel: momentos de la charla ---------- -->
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Momentos de la charla</span>
+        <h2>De la ilusión óptica a la psicología del color</h2>
+      </div>
+
+      <div class="carousel" id="carousel-momentos">
+        <div class="carousel-track">
+
+          <div class="carousel-slide">
+            <img src="img/charla/1.png" alt="Escultura clásica en blanco y negro usada para el ejercicio de ilusión óptica del punto en la nariz.">
+            <div class="carousel-text">
+              <span class="eyebrow">Apertura</span>
+              <h3>El ejercicio del punto y la ilusión óptica</h3>
+              <p>
+                La charla abrió con un ejercicio sencillo: mirar fijamente un punto durante
+                quince segundos y luego observar un recuadro blanco. El color residual que
+                aparece —relacionado con los estudios de Goethe— demuestra que el ojo siempre
+                está completando información, incluso la que no está presente.
+              </p>
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="img/charla/2.png" alt="Ficha comparativa de los colores rojo y rosa con su temperatura, olor y sabor asociados, junto a imágenes de lava, un corazón, tomates, frambuesas y un flamenco.">
+            <div class="carousel-text">
+              <span class="eyebrow">Catálogo personal de colores</span>
+              <h3>Rojo: cálido, frutal, intenso</h3>
+              <p>
+                Un mismo color puede asociarse a temperatura, olor y sabor. El rojo se percibe
+                cálido, con notas frutales y picantes; el rosa comparte la calidez pero se
+                inclina hacia lo dulce y floral. Este tipo de fichas ayuda a construir un
+                lenguaje visual propio antes de recurrir a la teoría.
+              </p>
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="img/charla/6.png" alt="Collage con una Virgen con manto azul, polvo de pigmento azul ultramar, una piedra de lapislázuli y el retrato La joven de la perla.">
+            <div class="carousel-text">
+              <span class="eyebrow">Historia del pigmento</span>
+              <h3>El azul que solo podían usar los reyes y la Virgen</h3>
+              <p>
+                El azul ultramar, extraído del lapislázuli, era tan costoso que se reservaba
+                para las figuras más importantes del arte sacro. Su legado simbólico —devoción,
+                distancia, lo divino— sigue presente en cómo asociamos el azul hoy.
+              </p>
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="img/charla/9.png" alt="Paleta de cinco tonos de verde junto a ilustraciones de época, un interior victoriano y un vestido verde de seda.">
+            <div class="carousel-text">
+              <span class="eyebrow">Moda y toxicidad</span>
+              <h3>El verde de Scheele en la moda victoriana</h3>
+              <p>
+                Muchas mujeres de la era victoriana vistieron este verde brillante sin saber
+                que contenía arsénico. Es un recordatorio de que la elección de color en la
+                industria también implica responsabilidad sobre los materiales y procesos.
+              </p>
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="img/charla/11.png" alt="Diagrama circular de psicología del color con la silueta de una cabeza humana y palabras como pasión, calma, energía y serenidad asociadas a cada color.">
+            <div class="carousel-text">
+              <span class="eyebrow">Psicología del color</span>
+              <h3>Respuestas conscientes, subconscientes e inconscientes</h3>
+              <p>
+                Sara Viloria invita a usar estos esquemas con cautela: el color no es universal,
+                depende del contexto y de la experiencia personal. Lo más valioso es construir
+                un catálogo propio de asociaciones, no copiar fórmulas genéricas.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="carousel-controls">
+          <button class="carousel-btn carousel-prev" aria-label="Diapositiva anterior">← Anterior</button>
+          <div class="carousel-dots" role="tablist" aria-label="Selector de diapositiva"></div>
+          <button class="carousel-btn carousel-next" aria-label="Diapositiva siguiente">Siguiente →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- Bilingüe: resumen de la charla ---------- -->
+  <section id="resumen-charla">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contenido bilingüe</span>
+        <h2>Resumen de la conferencia / Conference summary</h2>
+      </div>
+
+      <div class="lang-toggle" role="group" aria-label="Selector de idioma">
+        <button data-lang-btn="es" class="active" aria-pressed="true">Español</button>
+        <button data-lang-btn="en" aria-pressed="false">English</button>
+      </div>
+
+      <div data-lang="es">
+        <p>
+          Sara Viloria, colorista certificada por el Pantone Institute, abrió su charla con un
+          ejercicio de ilusión óptica para demostrar que el ojo humano completa información
+          incluso cuando no está presente. A partir de ahí invitó a construir un "catálogo
+          personal de colores": elegir un color del entorno, nombrarlo, asociarlo a un recuerdo
+          y describir cómo se siente.
+        </p>
+        <p>
+          Recorrió la historia de los pigmentos —negro de humo, azul ultramar, púrpura de Tiro,
+          verde Scheele— para mostrar que, aunque interesante, esa historia no basta para usar
+          el color de forma efectiva. Luego presentó el círculo cromático de Newton (centrado en
+          la óptica) y la teoría de Goethe (centrada en cómo nos sentimos), origen de la
+          psicología del color.
+        </p>
+        <p>
+          Cerró señalando que <strong>el color no es universal</strong>: depende del contexto,
+          la cultura y la experiencia de cada persona. Recomendó construir paletas análogas y
+          de contraste, probar antes de decidir, y usar herramientas como Google Arts o
+          inteligencia artificial solo como apoyo para investigar referentes, nunca como
+          sustituto del criterio propio.
+        </p>
+      </div>
+
+      <div data-lang="en">
+        <p>
+          Sara Viloria, a colorist certified by the Pantone Institute, opened her talk with an
+          optical illusion exercise to show that the human eye fills in information even when
+          it isn't there. From that starting point, she invited the audience to build a
+          "personal color catalog": pick a color from the environment, name it, link it to a
+          memory, and describe how it feels.
+        </p>
+        <p>
+          She walked through the history of pigments —cave smoke black, ultramarine blue,
+          Tyrian purple, Scheele's green— to show that, while fascinating, history alone isn't
+          enough to use color effectively. She then introduced Newton's color wheel (focused on
+          optics) and Goethe's theory (focused on how color makes us feel), the origin of color
+          psychology.
+        </p>
+        <p>
+          She closed by stressing that <strong>color is not universal</strong>: it depends on
+          context, culture, and personal experience. She recommended building both analogous
+          and contrasting palettes, testing before deciding, and using tools like Google Arts
+          or AI only as research support, never as a substitute for one's own judgment.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- Bootstrap demo: Accordion (intro al glosario) ---------- -->
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Glosario técnico</span>
+        <h2>Quince términos clave aprendidos en el evento</h2>
+        <p class="lede">
+          La página completa del glosario incluye búsqueda y todas las definiciones bilingües.
+          Aquí una muestra interactiva de tres términos.
+        </p>
+      </div>
+
+      <div class="accordion-item">
+        <details class="accordion-item">
+          <summary class="accordion-trigger">
+            <span>
+              <span class="term-en">Color theory</span><br>
+              <span class="term-es">Teoría del color</span>
+            </span>
+            <span class="accordion-icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="accordion-panel">
+            Estudio de cómo se generan, mezclan y perciben los colores, y de las relaciones
+            entre ellos a través de herramientas como el círculo cromático.
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary class="accordion-trigger">
+            <span>
+              <span class="term-en">Color semiotics</span><br>
+              <span class="term-es">Semiología del color</span>
+            </span>
+            <span class="accordion-icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="accordion-panel">
+            Disciplina que estudia el color como un sistema de signos: qué significados
+            culturales y simbólicos comunica un color en un contexto determinado.
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary class="accordion-trigger">
+            <span>
+              <span class="term-en">Pantone</span><br>
+              <span class="term-es">Pantone</span>
+            </span>
+            <span class="accordion-icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="accordion-panel">
+            Sistema estandarizado de identificación y comunicación del color, usado a nivel
+            global por diseñadores, marcas e industrias creativas para garantizar consistencia.
+          </div>
+        </details>
+      </div>
+
+      <div class="text-center mt-4">
+        <a href="glossary.html" class="btn">Ver glosario completo (15 términos) →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- Vínculo con sostenibilidad (preview) ---------- -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reflexión final</span>
+        <h2>Tecnología, sostenibilidad y economía circular</h2>
+        <p class="lede">
+          Así como un pigmento puede tener un origen contaminante, una decisión técnica también
+          tiene impacto. En la página de sostenibilidad reflexiono sobre reducción de residuos,
+          reutilización y producción sostenible aplicadas tanto a la moda como al desarrollo de
+          software.
+        </p>
+      </div>
+      <a href="sostenibilidad.html" class="btn btn-primary">Leer la reflexión completa</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     MODAL DE CRÉDITOS
+     ============================================================ -->
+<div class="modal-backdrop" id="credits-modal" role="dialog" aria-modal="true" aria-labelledby="credits-title">
+  <div class="modal">
+    <button class="modal-close" data-close-credits aria-label="Cerrar">×</button>
+    <span class="eyebrow">Ficha técnica del proyecto</span>
+    <h3 id="credits-title">Créditos y autoría</h3>
+    <p>
+      Sitio web informativo desarrollado como actividad académica para el evento Moda ECCI,
+      en el marco del programa de Análisis y Desarrollo de Software (ADSO) del SENA — Centro
+      de Manufactura en Textil y Cuero.
+    </p>
+    <ul class="credit-list">
+      <li>
+        <span class="role">Desarrollo y diseño</span>
+        <span class="name">Kevin Andrés Rojas Fierro</span>
+      </li>
+      <li>
+        <span class="role">Contenido y redacción</span>
+        <span class="name">Jhon Fredy Aguilera Bejarano</span>
+      </li>
+      <li>
+        <span class="role">Investigación y revisión</span>
+        <span class="name">Henry Alejandro Forero López</span>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Sobre el proyecto</h4>
+        <p>
+          Sitio informativo creado como evidencia académica de la experiencia en Moda ECCI,
+          relacionando teoría del color y semiología visual con competencias de desarrollo
+          FrontEnd (HTML5, CSS3, JavaScript y Bootstrap).
+        </p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="experiencia.html">Mi experiencia</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="sostenibilidad.html">Sostenibilidad</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Créditos</h4>
+        <p>Conferencia: Sara Viloria — Pantone Institute.</p>
+        <button class="footer-credits-btn" data-open-credits>Ver autores del proyecto</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Moda ECCI — Proyecto académico SENA</span>
+      <span>Hecho con HTML5, CSS3, JS &amp; Bootstrap</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
